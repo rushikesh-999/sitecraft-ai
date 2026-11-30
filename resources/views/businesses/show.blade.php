@@ -80,21 +80,15 @@
         </div>
 
         <div class="sc-card p-4 mb-4">
-            <h5 class="fw-bold mb-3"><i class="bi bi-search me-2 text-primary"></i>AI Research, Verification &amp; Website Generation</h5>
-            <p class="small text-secondary">
-                Step 1: Run research to inspect accessible links, search the web (when configured), and detect conflicting facts or blocked social sites.<br>
-                Step 2: Resolve any ambiguities, then generate your website strictly from verified facts.
-            </p>
+           <h5 class="fw-bold mb-3">
+        <i class="bi bi-globe me-2 text-primary"></i>Website Generation
+    </h5>
 
+    <p class="small text-secondary">
+        Your business information and uploaded files are ready.
+        Generate your website using the details you provided.
+    </p>
             <div class="d-flex flex-wrap gap-2 mb-3">
-                @if(Route::has('businesses.research'))
-                    <form action="{{ route('businesses.research', $business) }}" method="POST" data-loading="Researching sources...">
-                        @csrf
-                        <button type="submit" class="btn btn-outline-primary">
-                            <i class="bi bi-radar me-1"></i> Run Research &amp; Check Facts
-                        </button>
-                    </form>
-                @endif
 
                 @if(Route::has('businesses.generate'))
                     <form action="{{ route('businesses.generate', $business) }}" method="POST" data-loading="Generating website...">
