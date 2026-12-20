@@ -1,9 +1,9 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('title', 'Create Website | DemoSite')
 
 @section('content')
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2 ds-reveal">
     <div>
         <h2 class="fw-bold mb-1">Add Business Details</h2>
         <p class="text-secondary mb-0">Share what you have. DemoSite only uses verified facts and never invents details.</p>
@@ -18,7 +18,7 @@
 
     <div class="row g-4">
         <div class="col-lg-8">
-            <div class="sc-card p-4 mb-4">
+            <div class="sc-card sc-card-hover p-4 mb-4 ds-reveal">
                 <h5 class="fw-bold mb-3"><i class="bi bi-building me-2 text-primary"></i>1. Core Business Details</h5>
                 <div class="row g-3">
                     <div class="col-md-6">
@@ -59,7 +59,7 @@
                 </div>
             </div>
 
-            <div class="sc-card p-4 mb-4">
+            <div class="sc-card sc-card-hover p-4 mb-4 ds-reveal">
                 <h5 class="fw-bold mb-3"><i class="bi bi-link-45deg me-2 text-primary"></i>2. Online Presence &amp; Links (Optional)</h5>
                 <p class="small text-secondary mb-3">We inspect accessible websites and search listings. If a social platform blocks automated scraping, we will tell you honestly instead of guessing.</p>
                 <div class="row g-3">
@@ -92,7 +92,7 @@
         </div>
 
         <div class="col-lg-4">
-            <div class="sc-card p-4 mb-4">
+            <div class="sc-card sc-card-hover p-4 mb-4 ds-reveal">
                 <h5 class="fw-bold mb-3"><i class="bi bi-file-earmark-arrow-up me-2 text-primary"></i>3. Upload Documents &amp; Photos</h5>
 
                 <div class="mb-3">
@@ -118,7 +118,7 @@
                 </button>
             </div>
 
-            <div class="sc-card p-3 bg-light">
+            <div class="sc-card p-4 ds-reveal" style="background: linear-gradient(135deg, rgba(16,185,129,0.05), rgba(79,70,229,0.04)); border-color: rgba(16,185,129,0.2);">
                 <div class="fw-semibold small mb-1"><i class="bi bi-shield-check text-success me-1"></i>Golden Rule Promise</div>
                 <p class="small text-secondary mb-0">
                     DemoSite will never invent phone numbers, addresses, prices, or reviews. Any conflicting or missing info will be flagged for you to confirm.

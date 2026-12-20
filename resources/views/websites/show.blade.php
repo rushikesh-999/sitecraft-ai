@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('title', 'Edit & Preview: ' . $website->title . ' | DemoSite')
 
@@ -49,7 +49,7 @@
     </div>
 @endif
 
-<ul class="nav nav-pills mb-4" id="editorTabs" role="tablist">
+<ul class="nav nav-pills ds-pills mb-4" id="editorTabs" role="tablist">
     <li class="nav-item" role="presentation">
         <button class="nav-link active" id="preview-tab" data-bs-toggle="pill" data-bs-target="#preview-pane" type="button" role="tab">
             <i class="bi bi-display me-1"></i> Live Preview
@@ -69,9 +69,9 @@
 
 <div class="tab-content">
     <div class="tab-pane fade show active" id="preview-pane" role="tabpanel">
-        <div class="sc-card overflow-hidden border">
+        <div class="sc-card overflow-hidden" style="box-shadow: 0 24px 60px -24px rgba(15, 23, 42, 0.22);">
             <div class="bg-light border-bottom px-3 py-2 d-flex justify-content-between align-items-center small text-secondary">
-                <span><i class="bi bi-globe me-1"></i> Preview: {{ url('/sites/' . $website->slug) }}</span>
+                <div class="d-flex align-items-center gap-2"><span class="rounded-circle bg-danger bg-opacity-75" style="width:10px;height:10px;"></span><span class="rounded-circle bg-warning bg-opacity-75" style="width:10px;height:10px;"></span><span class="rounded-circle bg-success bg-opacity-75" style="width:10px;height:10px;"></span><span class="ms-2 px-3 py-1 rounded-pill bg-white border small text-secondary"><i class="bi bi-lock-fill text-success me-1"></i>{{ url('/sites/' . $website->slug) }}</span></div>
                 <span>Responsive Mobile &amp; Desktop View</span>
             </div>
             @include('sites._render', ['website' => $website])

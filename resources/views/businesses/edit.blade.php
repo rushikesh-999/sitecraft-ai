@@ -1,9 +1,9 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('title', 'Edit ' . $business->name . ' | DemoSite')
 
 @section('content')
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2 ds-reveal">
     <div>
         <h2 class="fw-bold mb-1">Edit Business: {{ $business->name }}</h2>
         <p class="text-secondary mb-0">Update verified details before regenerating or publishing.</p>
@@ -13,7 +13,7 @@
     </a>
 </div>
 
-<form action="{{ route('businesses.update', $business) }}" method="POST" class="sc-card p-4">
+<form action="{{ route('businesses.update', $business) }}" method="POST" class="sc-card p-4 ds-reveal">
     @csrf
     @method('PUT')
 
