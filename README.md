@@ -127,15 +127,7 @@ When an AI API key is unavailable, the application can use its labelled Demo Mod
 php artisan test
 ```
 
-## Screenshots
 
-Add screenshots of the following application pages to `docs/screenshots/`:
-
-- Dashboard
-- Business details form
-- Website editor and preview
-- Published website
-- Settings and AI configuration
 
 ## Demo Video
 
