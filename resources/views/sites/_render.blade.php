@@ -440,7 +440,7 @@
     <footer class="py-4 px-4 border-top bg-white">
         <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small" style="color: #64748b;">
             <div><strong style="color: var(--site-primary);">{{ $website->title }}</strong> &middot; &copy; {{ date('Y') }} All rights reserved.</div>
-            <div>Crafted with <span style="color: var(--site-accent); font-weight: 600;">DemoSite</span></div>
+            <div>Crafted with <span style="color: var(--site-accent); font-weight: 600;">SiteCraft Ai</span></div>
         </div>
     </footer>
 

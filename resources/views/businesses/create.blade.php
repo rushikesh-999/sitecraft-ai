@@ -3,15 +3,24 @@
 @section('title', 'Create Website | DemoSite')
 
 @section('content')
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2 ds-reveal">
-    <div>
-        <h2 class="fw-bold mb-1">Add Business Details</h2>
-        <p class="text-secondary mb-0">Share what you have. DemoSite only uses verified facts and never invents details.</p>
+<section class="ds-hero mb-4 ds-reveal" style="padding: 28px 34px;">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+        <div>
+            <span class="ds-pill mb-2"><i class="bi bi-magic text-info"></i> New Website Builder</span>
+            <h2 class="fw-bold mb-1 text-white">Add Business Details</h2>
+            <p class="mb-0 text-white text-opacity-75 small">Share what you have. DemoSite only uses verified facts and never invents details.</p>
+        </div>
+        <a href="{{ route('dashboard') }}" class="btn btn-outline-light rounded-pill px-3 border-opacity-25">
+            <i class="bi bi-arrow-left me-1"></i> Back to Dashboard
+        </a>
     </div>
-    <a href="{{ route('dashboard') }}" class="btn btn-outline-secondary rounded-3">
-        <i class="bi bi-arrow-left me-1"></i> Back to Dashboard
-    </a>
-</div>
+    <div class="d-flex flex-wrap gap-2 pt-3 border-top border-white border-opacity-10 small text-white-50">
+        <span class="badge rounded-pill bg-white bg-opacity-25 text-white px-3 py-2"><i class="bi bi-1-circle-fill me-1"></i>Core Details</span>
+        <span class="badge rounded-pill bg-white bg-opacity-10 text-white-50 px-3 py-2"><i class="bi bi-2-circle me-1"></i>Online Links</span>
+        <span class="badge rounded-pill bg-white bg-opacity-10 text-white-50 px-3 py-2"><i class="bi bi-3-circle me-1"></i>PDFs &amp; Photos</span>
+        <span class="badge rounded-pill bg-white bg-opacity-10 text-white-50 px-3 py-2"><i class="bi bi-stars me-1"></i>AI Generate</span>
+    </div>
+</section>
 
 <form action="{{ route('businesses.store') }}" method="POST" enctype="multipart/form-data" data-loading="Saving business...">
     @csrf

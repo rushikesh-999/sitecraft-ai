@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'DemoSite | Dashboard')
+@section('title', 'SiteCraft Ai | Dashboard')
 
 @section('content')
 <!-- Cinematic Hero Banner -->
@@ -10,7 +10,7 @@
             <span class="ds-pill mb-3">
                 <i class="bi bi-stars text-info"></i> AI-Powered Website Studio
             </span>
-            <h1 class="display-6 fw-bold mb-2 text-white">Welcome to DemoSite</h1>
+            <h1 class="display-6 fw-bold mb-2 text-white">Welcome to SiteCraft Ai</h1>
             <p class="mb-4 text-white text-opacity-75" style="max-width: 560px; font-size: 15.5px; line-height: 1.65;">
                 Build, customize, and publish modern, verified business websites in minutes — grounded strictly in real business details, PDFs, and photos.
             </p>
@@ -29,7 +29,7 @@
                     <span class="rounded-circle bg-danger bg-opacity-75" style="width:9px;height:9px;"></span>
                     <span class="rounded-circle bg-warning bg-opacity-75" style="width:9px;height:9px;"></span>
                     <span class="rounded-circle bg-success bg-opacity-75" style="width:9px;height:9px;"></span>
-                    <span class="ms-2 small text-white-50">demosite.studio/live</span>
+                    <span class="ms-2 small text-white-50">sitecraft.ai/live</span>
                 </div>
                 <div class="p-3 rounded-3 bg-white bg-opacity-10 mb-2">
                     <div class="rounded-pill bg-info bg-opacity-50 mb-2" style="height:8px; width:42%;"></div>
